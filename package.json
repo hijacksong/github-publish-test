@@ -1,0 +1,13 @@
+{
+  "name": "github-publish-test",
+  "version": "1.0.0",
+  "description": "测试GitHub发布自动化skill",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["test", "github", "automation"],
+  "author": "hijacksong",
+  "license": "MIT"
+}
